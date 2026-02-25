@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divine Bites</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==================== HEADER / NAVBAR ==================== -->
+<nav  class="navbar navbar-expand-lg bg-white py-3 shadow-sm sticky-top">
+  <div class="container">
+    <!-- restaurant name left -->
+    <a class="navbar-brand" href="#"><i class="fas fa-utensils me-2" style="color: #c97c5b;"></i>Divine Cooking</a>
+    <!-- toggler for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- nav links right -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#Home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ==================== HERO SECTION ==================== -->
+<section id="Home" class="hero-section">
+  <div class="hero-inner">
+    <h1>Delicious moments await</h1>
+    <p class="lead fs-3 mb-4">Fresh ingredients • wood-fired • cozy atmosphere</p>
+    <a href="#menu" class="btn btn-warning btn-lg">Explore menu</a>
+  </div>
+</section>
+
+<!-- ==================== MENU SECTION ==================== -->
+<section id="menu" class="py-5 container">
+  <h2 class="section-title">Our signature dishes</h2>
+  <div class="row g-4">
+    <!-- item 1 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card menu-card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1780&auto=format&fit=crop" class="card-img-top" alt="Grilled salmon bowl">
+        <div class="card-body">
+          <h5 class="card-title">Honey-glazed salmon</h5>
+          <p class="card-text">Wild salmon with roasted vegetables, quinoa, and lemon herb dressing.</p>
+          <p class="menu-price">$25.00</p>
+        </div>
+      </div>
+    </div>
+    <!-- item 2 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card menu-card">
+        <img src="images/Truffle mushroom pizza.png" class="card-img-top" alt="Wood-fired pizza">
+        <div class="card-body">
+          <h5 class="card-title">Truffle mushroom pizza</h5>
+          <p class="card-text">Wood-fired thin crust, wild mushrooms, truffle oil, and fresh arugula.</p>
+          <p class="menu-price">$20.00</p>
+        </div>
+      </div>
+    </div>
+    <!-- item 3 -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card menu-card">
+        <img src="images/LAVA CAKE.avif"card-img-top" alt="Decadent chocolate dessert">
+        <div class="card-body">
+          <h5 class="card-title">Lava cake</h5>
+          <p class="card-text">Warm chocolate cake with molten center, vanilla bean ice cream.</p>
+          <p class="menu-price">$15.00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- extra call to action badge -->
+  <div class="text-center mt-4">
+    <span class="badge bg-warning text-dark px-4 py-2">Chef's specials change weekly</span>
+  </div>
+</section>
+
+<!-- ==================== ABOUT US SECTION ==================== -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">About Divine Cooking</h2>
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <img src="images/GLAZED SALMON.avif" alt="Cozy restaurant interior" class="about-img">
+      </div>
+      <div class="col-md-6">
+        <p class="fs-5" style="line-height: 1.8;">
+          Founded in 2020 by the Essiet family,Divine cooking brings the taste of rustic Nigerian  cooking to the heart of the city. We believe in honest food made from scratch, using locally sourced produce and traditional recipes passed down through generations. Whether you're here for a weekday lunch or a celebratory dinner, our warm ambiance and attentive service make every visit special. <br><br>
+          <i class="fas fa-check-circle text-success me-2"></i> Certified organic ingredients<br>
+          <i class="fas fa-check-circle text-success me-2"></i> 100% handmade pastries<br>
+          <i class="fas fa-check-circle text-success me-2"></i> Family-owned & operated
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONTACT SECTION ==================== -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Get in touch</h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10">
+        <!-- Bootstrap form component -->
+        <form class="p-4 bg-white rounded-4 shadow-sm">
+          <div class="mb-4">
+            <label for="name" class="form-label fw-semibold">Your name</label>
+            <input type="text" class="form-control" id="name" placeholder="e.g.Essiet Divine">
+          </div>
+          <div class="mb-4">
+            <label for="email" class="form-label fw-semibold">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com">
+          </div>
+          <div class="mb-4">
+            <label for="message" class="form-label fw-semibold">Message / reservation details</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="We'd love to hear from you..."></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-submit px-5">Send message</button>
+          </div>
+        </form>
+        <!-- contact info -->
+        <p class="text-muted mt-4 text-center">
+          <i class="fas fa-phone-alt me-2" style="color:#c97c5b;"></i> 08133953612 •  
+          <i class="fas fa-map-pin mx-2" style="color:#c97c5b;"></i> 36 Via del Gusto, Foodie City
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container text-center">
+    <div class="mb-3">
+      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+    </div>
+    <p class="small opacity-75 mb-0">© 2025 Divine Cooking Restaurant. Crafted with love & fresh ingredients.</p>
+    <p class="small mt-2 mb-0">
+      <span class="badge bg-secondary bg-opacity-25">Images: Unsplash (food & interior)</span>
+    </p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Smooth scroll script -->
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
